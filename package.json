@@ -1,0 +1,32 @@
+{
+  "name": "jsnew",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "testui": "npx playwright test --ui",
+    "report": "npx playwright show-report",
+    "allureFile": "npx allure awesome ./allure-results --single-file"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Artpikozov/JSnew.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Artpikozov/JSnew/issues"
+  },
+  "homepage": "https://github.com/Artpikozov/JSnew#readme",
+  "devDependencies": {
+    "@faker-js/faker": "^10.1.0",
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0"
+  },
+  "dependencies": {
+    "allure": "^3.0.0-beta.22",
+    "allure-playwright": "^3.4.2"
+  }
+}
